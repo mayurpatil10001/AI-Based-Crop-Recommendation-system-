@@ -1,0 +1,53 @@
+# Core dependencies for Agricultural AI Decision Support System
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Data Science and Machine Learning
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+joblib==1.3.2
+
+# Computer Vision and Image Processing
+opencv-python==4.8.0.76
+tensorflow==2.13.0
+Pillow==10.0.0
+
+# Speech Recognition and Text-to-Speech
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+pyaudio==0.2.11
+
+# Translation and Language Support
+googletrans==4.0.0rc1
+
+# Database
+sqlite3  # Built-in with Python
+
+# HTTP Requests
+requests==2.31.0
+
+# Scientific Computing
+scipy==1.11.1
+
+# Geospatial Data
+geopy==2.3.0
+
+# Configuration and Environment
+python-dotenv==1.0.0
+
+# Testing
+pytest==7.4.2
+pytest-flask==1.2.0
+
+# Production Server
+gunicorn==21.2.0
+
+# Additional Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Optional: For enhanced performance
+# numba==0.57.1
